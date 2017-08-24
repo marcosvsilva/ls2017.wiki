@@ -4,7 +4,7 @@
 
 `cat <nome do arquivo> -n`
 
-**Comando apresentar os nomes dos arquivos com a extensão .java, contidos em determinado diretório, em ordem decrescente do número de linhas**
+**Comando para apresentar os nomes dos arquivos com a extensão .java, contidos em determinado diretório, em ordem decrescente do número de linhas**
 
 `wc -l  *.java | sort -r`
 

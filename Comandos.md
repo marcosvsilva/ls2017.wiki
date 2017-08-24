@@ -21,12 +21,12 @@
 ## O comando history
 * Nós permite visualizar os últimos comandos executados pelo bash
 
-## Para exibir a documentação de um determinado comando podemos utilizar:
+## Para exibir a documentação de um determinado comando podemos utilizar
 * man \<comando\>
 * help \<comando\> 
 
 ## O programa Rsync
 * É um programa utilizado para sincronizar arquivos e diretórios entre duas localidades diferentes enquanto minimiza a transferência de dados.
 
-## O comando para acompanhar as mudanças em um arquivo de texto é
+## Para acompanhar as mudanças em um arquivo de texto podemos utilizar
 * tail -F \<nomodoarquivo\>

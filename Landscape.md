@@ -2,10 +2,23 @@
 
 1. **Quantos produtos/serviços existem na figura?**
 
-Existem 297 produtos e serviços na figura.
+    Existem 297 produtos e serviços na figura.
 
 2. **Quantos produtos/serviços você conhece?**
 
-14 Produtos e serviços.
+    14 Produtos e serviços.
 
-3. **Selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos**
+3. **Selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos.**
+
+* **GitLab** é uma ferramenta que compreende vários serviços uma ferramenta só, denominada de laboratório, ela compreende o serviço de revisão de código, CI, e CD. Por ser mantida pelo GitHub a mesma possui integração quase que nativa com o GitHub e ainda inclui gerenciamento de repositório Git, rastreamento de problemas, revisão de código, IDE, fluxos de atividades, wikis e muito mais.
+
+* **Netflix Ribbon** é uma biblioteca que da suporte à comunicação entre processos na nuvem com inclusão de equilibradores de carga do lado do cliente Netflix e clientes para serviços de nível intermediário. Fornece vários recursos como regras de balanceamento de carga múltiplas e em conexão, integração com descoberta de serviço, resiliência de falha embutida, nuvem habilitada entre outros e compreende 3 subprojetos, Ribbon-core, Ribbon-eureka e Ribbon-httpclient.
+
+* **Hyperbahn** é uma rede de sobreposição de roteadores projetados para suportar o protocolo TChannel RPC. Está rede é baseada em Ringpop, os nós do roteador convergem dinamicamente e trocam mensagem por serviços conhecidos para uma criar um  "anel" de hash consistentes, formando uma malha de serviços que podem enviar solicitações entre si sem intervenção humana ou conhecimento de portas e endereços específicos, está rede permite a descoberta e roteamento de serviços para sistemas de grande escala compostos por muitos microservices. O uso desta rede garante distribuição, tolerância a falhas e alta disponível, permite ainda que um serviço encontre e se comunique com os outros de forma simples e confiável sem ter que saber onde esses serviços funcionam.
+
+* **SmartStack** é uma estrutura automatizada de descoberta e registro de serviços. A estrutura utiliza a Arquitetura Orientada a Serviço (SOA) que permite que se conecte de forma rápida e confiável a outros serviços que necessitar e que outros serviços possam se conectar ao serviço de origem por meio de implementação simples.
+
+* **Ceph** é uma Loja Autônoma de Objetos Distribuídos Confiável (RADOS). Fornece aplicativos com armazenamento de objetos, blocos e sistemas de arquivos em um único armazenamento unificado. Esta loja torna o projeto flexível, altamente confiável e fácil de gerenciar.
+
+* **OpenContrail** é uma plataforma de virtualização de rede para a nuvem. Ele foi projetado em visão de escalabilidade. A plataforma é dividida em grupos funcionais denominado "nós", cada "nó" é uma construção lógica e não implica necessariamente um dispositivo físico/servidor/VM. No entanto, pode-se implantar um "nó" em seu próprio servidor físico ou VM. Várias instâncias de cada "nó" podem ser implantadas para alta disponibilidade e redundância.
+

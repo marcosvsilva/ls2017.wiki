@@ -36,54 +36,98 @@
 
 ### Database & Data Warehouse
 
+* SQLServer
+
 ### Streaming
+
+* Storm
 
 ### SCM
 
+* GitHub
+
 ### Registry Services
 
+* Azure Registry
+
 ### Application Definition
+
+* Bitnami
 
 ## Orchestration & Management
 
 ### Scheduling & Orchestration
 
+* Kubernetes
+
 ### Coordination & Service Discovery
 
+* CoreDNS
+
 ### Service Management
+
+* Linkerd
 
 ## Runtime
 
 ### Cloud-Native Storage
 
+* Ceph
+
 ### Container Runtime
 
+* Containerd
+
 ### Cloud-Native Network
+
+* CNI
 
 ## Provisioning
 
 ### Bare Metal
 
+* VMWare
+
 ### Infr. Automation
+
+* Juju
 
 ### Host Management / Tooling
 
+* Puppet
+
 ### CI/CD
+
+* TeamCity
 
 ### CI/CD Security
 
+* Notary
+
 ## Public Cloud
+
+* Oracle Cloud
 
 ## Plataforms
 
 ### PaaS / Container Service
 
+* Flynn
+
 ### Serveless/Event-based
+
+* PubHub BLOCKS
 
 ## Observability & Analysis
 
 ### Monitoring
 
+* Prometheus
+
 ### Logging
 
+* Fluentd
+
 ### Tracing
+
+* OpenTracing

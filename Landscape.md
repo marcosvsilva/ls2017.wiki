@@ -1,14 +1,14 @@
 # Atividade dia 30/08
 
-1. **Quantos produtos/serviços existem na figura?**
+### Quantos produtos/serviços existem na figura?
 
     Existem 297 produtos e serviços na figura.
 
-2. **Quantos produtos/serviços você conhece?**
+### Quantos produtos/serviços você conhece?
 
     14 Produtos e serviços.
 
-3. **Selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos.**
+### Selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos.
 
 * **GitLab** é uma ferramenta que compreende vários serviços uma ferramenta só, denominada de laboratório, ela compreende o serviço de revisão de código, CI, e CD. Por ser mantida pelo GitHub a mesma possui integração quase que nativa com o GitHub e ainda inclui gerenciamento de repositório Git, rastreamento de problemas, revisão de código, IDE, fluxos de atividades, wikis e muito mais.
 
@@ -131,3 +131,8 @@
 ### Tracing
 
 * OpenTracing
+
+***
+
+### Atividade Supervisionada
+

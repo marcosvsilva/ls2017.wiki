@@ -29,3 +29,61 @@
 * **PubNub BLOCKS** A PubNub desenvolveu uma rede de transmissão de dados para que os desenvolvedores criem aplicativos em tempo real tão facilmente quanto a construção de uma página da web. O PubNub Data Stream Network fornece infra-estrutura global da nuvem e blocos de construção chave para a interatividade em tempo real. O **PubNub BLOCKS** é uma grande coleção de funcionalidade predefinidos e personalizáveis de determinado assunto, como Twitter e outros.
 
 * **WeaveNet** é um conjunto de ferramentas de rede nativa da nuvem. Ele cria uma rede virtual que conecta os recipientes do Docker em vários hosts e permite sua descoberta automática. Permite a configuração de subsistemas e subprojetos que fornecem DNS, IPAM, um firewall virtual distribuído dentre outros.
+
+***
+
+## App Definition & Development
+
+### Database & Data Warehouse
+
+### Streaming
+
+### SCM
+
+### Registry Services
+
+### Application Definition
+
+## Orchestration & Management
+
+### Scheduling & Orchestration
+
+### Coordination & Service Discovery
+
+### Service Management
+
+## Runtime
+
+### Cloud-Native Storage
+
+### Container Runtime
+
+### Cloud-Native Network
+
+## Provisioning
+
+### Bare Metal
+
+### Infr. Automation
+
+### Host Management / Tooling
+
+### CI/CD
+
+### CI/CD Security
+
+## Public Cloud
+
+## Plataforms
+
+### PaaS / Container Service
+
+### Serveless/Event-based
+
+## Observability & Analysis
+
+### Monitoring
+
+### Logging
+
+### Tracing

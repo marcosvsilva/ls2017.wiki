@@ -136,3 +136,12 @@
 
 ### Atividade Supervisionada
 
+O interesse das ferramentas apresentadas pela landscape se torna alto, pois existem diversas ferramentas que auxiliam em todas etapas do processo de construção de software.
+
+Os softwares auxiliam o projeto, otimizando a construção do processo, minimizando o custo com tempo e recursos humanos, aumentando a gerência e com isso aumenta a qualidade do produto final do processo de construção de software.
+
+As ferramentas auxiliam na parte técnica do processo com os bancos de dados, ferramentas de integração e apis, na parte de gerência com software voltando a gestão de processos de construção de software como na própria parte de implementação e construção do software editores de texto inteligentes e compiladores.
+
+O maior interesse nas ferramentas vem da otimização do trabalho, na diminuição do retrabalho entre projetos, na maximização da qualidade do produto final e na maior gerência e organização dos processos.
+
+O interesse nas diversas ferramentas, mesmo que ferramentas diferentes que atuam na mesma área e no mesmo seguimento vem das particularidades de cada ferramenta, pois cada ferramenta tem sua particularidade, suas funcionalidades e se adequam melhor a cada projeto de construção pois nenhum é igual e demanda critério e requisitos diferentes que devem ser atendidos nos mais diversos seguimentos e área de construção de um software.

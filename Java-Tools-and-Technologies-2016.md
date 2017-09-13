@@ -16,9 +16,15 @@
 
 * **MongoDB** é uma aplicação de banco de dados noSQL, orientado a documentos, de alta performance e sem schemas.
 
+* **Vaaadin** é um framework de código aberto para desenvolvimento web, atuando majoritariamente no lado do servidor, e no lado cliente, Vaadin foi feito e pode ser extendido pelo GWT, e utilizando AJAX para uma experiência interativa. Seu maior recurso é a possibilidade de usar JavaEE como a única linguagem para criar conteúdo web.
+
+* **Concourse** é uma ferramenta de integração contínua com o objetivo final de fornecer um sistema expressivo com o menor número de partes móveis distintas possível. Se limita a três conceitos fundamentais: tarefas, recursos e os trabalhos que os compõem. Recursos interessantes como disparadores cronometrados e sincronização do uso de ambientes externos são modelados em termos destes, ao invés de como camadas em cima.
+
 * **Wildfly** é um servidor open source de aplicação JavaEE, sucessor do Jboss, escrito em java.
 
 * **H2** é um sistema gerenciador de banco de dados relacional escrito em java e de código livre. Com a vantagem de ser muito mais leve que a maioria dos concorrentes, suportando as mesmas funções padrão dos mesmos.
+
+* **Deeplearning4j** é um conjunto de ferramentas baseado em java para construção, treinamento e implantação de Redes Neurais.
 
 * **Jetty** é um servidor http e contêiner servlet, capaz de disponibilizar conteúdo estático ou dinâmico, de instância unica ou distribuída. Sua principal vantagem é a facilidade de configuração, se comparado às ferramentas mais comuns.
 

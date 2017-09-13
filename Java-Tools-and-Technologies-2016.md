@@ -28,8 +28,14 @@
 
 * **Jetty** é um servidor http e contêiner servlet, capaz de disponibilizar conteúdo estático ou dinâmico, de instância unica ou distribuída. Sua principal vantagem é a facilidade de configuração, se comparado às ferramentas mais comuns.
 
+* **JHipster** é uma plataforma de desenvolvimento para gerar, desenvolver e implantar aplicativos Web Spring Boot + Angular e microservices.
+
 * **Bamboo** é uma aplicação para apoiar a integração contínua. É baseado em um workflow bem definido, cujas etapas são: project, plan, stage, job e task.
+
+* **Hazelcast Jet** 
 
 * **VisualVM** é uma ferramenta que fornece uma visão detalhada sobre as aplicações java rodando nas JVM,
 
 * **Apache Cassandra** é um sistema de banco de dados não relacional distribuído projetado para manter grandes quantidades de dados através de muitos servidores distintos, oferecendo assim alta disponibilidade sem ponto crítico de falha onde um erro compromete todo o sistema).
+
+* **Weka** é um pacote de software escrito em Java que tem como objectivo agregar algoritmos provenientes de diferentes abordagens/paradigmas na sub-área da inteligência artificial dedicada ao estudo de aprendizagem de máquina.

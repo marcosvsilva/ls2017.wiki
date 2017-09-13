@@ -32,10 +32,16 @@
 
 * **Bamboo** é uma aplicação para apoiar a integração contínua. É baseado em um workflow bem definido, cujas etapas são: project, plan, stage, job e task.
 
-* **Hazelcast Jet** 
+* **Hazelcast Jet** é uma plataforma de computação distribuída para o processamento rápido de grandes conjuntos de dados. Fornece funcionalidade de armazenamento, execução paralela, execução de aplicativos intensivos em dados de tempo real. Usa gráficos acíclicos direcionados para modelar relações entre etapas individuais no pipeline de processamento de dados.
 
 * **VisualVM** é uma ferramenta que fornece uma visão detalhada sobre as aplicações java rodando nas JVM,
 
 * **Apache Cassandra** é um sistema de banco de dados não relacional distribuído projetado para manter grandes quantidades de dados através de muitos servidores distintos, oferecendo assim alta disponibilidade sem ponto crítico de falha onde um erro compromete todo o sistema).
 
 * **Weka** é um pacote de software escrito em Java que tem como objectivo agregar algoritmos provenientes de diferentes abordagens/paradigmas na sub-área da inteligência artificial dedicada ao estudo de aprendizagem de máquina.
+
+* **Kotlin** é uma Linguagem de programação que compila para a Máquina virtual Java e que também pode ser traduzida para JavaScript e compilada para código nativo. É desenvolvida pela JetBrains e apesar de a sintaxe de Kotlin diferir da de Java, Kotlin é projetada para ter uma interoperabilidade total com codigo Java.
+
+* **Grafana** é uma solução de análise e métrica de código aberto. É mais comumente usado para visualizar dados de séries temporais para infra-estrutura e análise de aplicativos, mas muitos o usam em outros domínios, incluindo sensores industriais, domótica, clima e controle de processos.
+
+* **Prometheus** é o segundo projeto hospedado da Cloud Native Computing Foundation (CNCF), A CNCF é uma organização da Fundação Linux dedicada ao avanço do desenvolvimento de tecnologias nativas da nuvem, ela possui vários projetos notórios como o Kubernetes, OpenTracing, Fluentd, linkerd, gRPC, CoreDNS, containerd, rkt e o CNI. O Prometheus foi um projeto inbubado que de monitoramento de código aberto e um kit de ferramentas de alerta, o mesmo ajuda as empresas com métricas e monitoramento à medida que se deslocam para um mundo computacional nativo da nuvem.

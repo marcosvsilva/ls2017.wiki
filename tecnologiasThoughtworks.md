@@ -60,8 +60,22 @@
      * [Pa11y Webservice](https://github.com/pa11y/webservice)
      * [Pa11y CI](https://github.com/pa11y/ci)
 
-* 62 - Scikit-learn
-* 70 - Clojure.spec
-* 74 - spaCy
-* 94 - Instana
-* 102 - Three.js
+* 62 - [Scikit-learn](http://scikit-learn.org/)
+
+     Conjuntos de dados padrão, por exemplo, os conjuntos de dados de íris e dígitos para a classificação e o conjunto de dados dos preços das casas de Boston para regressão.
+
+* 70 - [Clojure.spec](https://clojure.org/about/spec)
+
+     É uma linguagem dinâmica, isso significa que as anotações de tipo não são necessárias para que o código seja executado. Obtém verificação de tempo de execução de um conjunto mais rico de tipos pela própria JVM.
+
+* 74 - [spaCy](https://spacy.io/)
+
+     É uma API que preparar o texto para o aprendizado profundo. Interage perfeitamente com TensorFlow, Keras, Scikit-Learn, Gensim e o resto do ecossistema de AI da Python.
+
+* 94 - [Instana](https://www.instana.com/)
+
+     APM Dinâmico para Aplicações de Microserviços. É uma solução APM de próxima geração que monitora automaticamente aplicativos modernos dinâmicos.
+
+* 102 - [Three.js](https://threejs.org/)
+
+     O objetivo do projeto é criar uma biblioteca 3D fácil de usar e leve. A biblioteca fornece renderizadores \<canvas\>, \<svg\>, CSS3D e WebGL.

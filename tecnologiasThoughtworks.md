@@ -28,13 +28,38 @@
 
      Abreviação para HTTP Strict Transport Security, o servidor informaria ao navegador que a conexão entre ambos só pode ser feita de forma segura. Assim, no início do processo, o browser faria a ligação com o site do banco, receberia as informações e emitiria uma notificação de que a conexão não é segura e, portanto, não pode ser completada, evitando a interceptação dos seus dados.
 
-* 35 - Cassandra carefully
-* 40 - Hyperledger
-* 44 - Mesosphere DCOS
-* 52 - wit.ai
-* 56 - Grafana
-* 58 - Cake and Fake
-* 61 - Pa11y
+* 35 - [Cassandra carefully](https://www.thoughtworks.com/pt/radar/platforms/cassandra-carefully)
+
+     É um banco de dados é uma solução de Big Data poderoso, escalável para armazenar e processar grandes quantidades de dados, muitas vezes usando centenas de nós dividida em vários locais em todo o mundo.
+
+* 40 - [Hyperledger](https://www.hyperledger.org/)
+
+     É um projeto colaborativo envolvendo várias indústrias, seu objetivo é suportar livros razão distribuídos com base na Blockchain.
+
+* 44 - [Mesosphere DCOS](https://mesosphere.com/product/)
+
+     Como sistema operacional de datacenter, o DC / OS é um sistema distribuído, um gerenciador de cluster, uma plataforma de contêiner e um sistema operacional.
+
+* 52 - [wit.ai](https://wit.ai/)
+
+     Capacitar os desenvolvedores com uma plataforma de linguagem natural aberta e extensível. Wit.ai aprende a linguagem humana de cada interação e alavanca a comunidade: o que é aprendido é compartilhado entre os desenvolvedores.
+
+* 56 - [Grafana](https://grafana.com/)
+
+     Grafana é uma solução de análise e métrica de código aberto. É mais comumente usado para visualizar dados de séries temporais para infra-estrutura e análise de aplicativos, mas muitos o usam em outros domínios, incluindo sensores industriais, domótica, clima e controle de processos.
+
+* 58 - [Cake and Fake](https://www.thoughtworks.com/pt/radar/tools/cake-and-fake)
+
+     Cake usa uma DSL construída em C #, enquanto Fake usa F #. Cada um viu um crescimento significativo ao longo do ano passado e provou ser uma alternativa viável para o MSBuild para orquestrar tarefas comuns de compilação em projetos .NET.
+
+* 61 - [Pa11y](http://pa11y.org/)
+
+     Variedade de ferramentas de código aberto e gratuito para ajudar designers e desenvolvedores a tornar suas páginas mais acessíveis
+     * [Pa11y](https://github.com/pa11y/pa11y)
+     * [Pa11y Dashboard](https://github.com/pa11y/dashboard)
+     * [Pa11y Webservice](https://github.com/pa11y/webservice)
+     * [Pa11y CI](https://github.com/pa11y/ci)
+
 * 62 - Scikit-learn
 * 70 - Clojure.spec
 * 74 - spaCy

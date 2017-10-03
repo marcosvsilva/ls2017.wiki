@@ -10,8 +10,8 @@
 
      * Possíveis erros - tentativas vazias / catch / finally / switch statements
      * Código morto - variáveis ​​locais, parâmetros e métodos privados não utilizados
-     * Código sub-óptimo - desperdício String / StringBuffer uso
-     * Expressões excessivamente complicadas - instruções desnecessárias se, para loops que poderiam ser      * enquanto loops
+     * Código sub-óptimo - desperdício do uso de String / StringBuffer
+     * Expressões excessivamente complicadas - instruções desnecessárias se para loops que poderiam ser condições menores
      * Código duplicado - código copiado / colado significa erros copiados / colados
 
 * [spotbugs](https://spotbugs.github.io/)

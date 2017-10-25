@@ -20,7 +20,7 @@ As funçoes do VisualVM são várias, dentre elas, as principais são:
 
 ### Software Usado
 
-Para o usu experimental do software visualvm foi utilizado um software java simples de dois laços encadeados para contagem até um número X informado pelo usuário.
+Para o uso experimental do software visualvm foi utilizado um software java simples de dois laços encadeados para contagem até um número X informado pelo usuário.
      
 Podemos ver seu código fonte:
 ![](https://s1.postimg.org/57o9nh0nu7/codigofonte.png)

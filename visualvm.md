@@ -2,15 +2,19 @@
 
 ## Sobre o VisualVm
 
-O VisualVM fornece informações detalhadas sobre aplicativos Java enquanto eles estão sendo executados na Java Virutal Machine (JVM).
+VisualVM monitora e soluciona problemas de aplicativos executados no Java 1.4+ de vários fornecedores usando várias tecnologias, incluindo jvmstat, JMX, Serviceability Agent (SA) e Attach API.
 
 As funçoes do VisualVM são várias, dentre elas, as principais são:
-* Detectação e listagem automática de aplicativos Java locais e remoto.
-* Monitor de uso da CPU dos aplicativos, as atividades do GC, o heap e a memória do metaspace/geração permanente, o número de classes carregadas e os threads em execução.
-* Monitaramento das threads executados em um processo Java.
-* Monitor de análise e desempenho das aplicações e gerenciamento de memória das mesmas.
-* Visualização de snapshots de memória .hprof
-* Possibilidade de salvar configurações de aplicações e ambientes em tempo de execução junto com todos os threads dumps, heap dumps e profiler snaphots em um único snapshot da aplicação, para que possa ser processado posteriormente offline.
+
+* Exibir processos Java locais e remotos.
+* Exibir Configuração e Ambiente do Processo.
+* Monitorar o desempenho e a memória do processo.
+* Visualize threads de processo.
+* Profile Performance And Memory Usage.
+* Take And Display Thread Dumps.
+* Pegue e procure despejos de pilha.
+* Analise os despejos do núcleo.
+* Analisar aplicativos fora de linha.
 
 ## Teste da Ferramenta
 

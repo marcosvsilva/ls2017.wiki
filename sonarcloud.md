@@ -36,7 +36,7 @@ Toda análise foi realizada no branch master do repositório.
   * isValidWith(@Nullable Constraint constraint);
   * copyOver(RelationalSymbolicValue.Kind kind);
   
-  Uma solução para esta replicação séria a criação de uma classe comum entre as dependência destas duas funções para que todas elas usem a mesma classe para estas operações.
+  Uma solução para esta replicação séria a criação de uma classe biblioteca que contemplaria a dependência destas funções, e onde estas fossem de uso necessário, seriam importadas como dependência e usada de somente uma classe.
 
 * Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%?
 

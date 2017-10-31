@@ -39,3 +39,5 @@ Toda análise foi realizada no branch master do repositório.
   Uma solução para esta replicação séria a criação de uma classe comum entre as dependência destas duas funções para que todas elas usem a mesma classe para estas operações.
 
 * Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%?
+
+  A classe com maior percentual de cobertura dos testes ainda inferior a 100% e a classe [BytecodeCFGBuilder.java](https://github.com/SonarSource/sonar-java/blob/7d4a3d8ec8037b727d1f7f59d0d4d05fb2248f85/java-frontend/src/main/java/org/sonar/java/bytecode/cfg/BytecodeCFGBuilder.java) com uma cobertura de 99%

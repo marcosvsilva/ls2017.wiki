@@ -32,9 +32,9 @@ Toda análise foi realizada no branch master do repositório.
 
   As classes [DivisionByZeroCheck.java](https://github.com/SonarSource/sonar-java/blob/57248943e38781d1d94f907465ed64ed25052809/java-frontend/src/main/java/org/sonar/java/se/checks/DivisionByZeroCheck.java) e a classe [ObjectConstraint.java](https://github.com/SonarSource/sonar-java/blob/32faf88f4cbe133f84ddf39e93fbdae2980829dd/java-frontend/src/main/java/org/sonar/java/se/constraint/ObjectConstraint.java) possui códigos duplicados nas funções:
   
-  * valueAsString()
-  * isValidWith(@Nullable Constraint constraint)
-  * copyOver(RelationalSymbolicValue.Kind kind)
+  * valueAsString();
+  * isValidWith(@Nullable Constraint constraint);
+  * copyOver(RelationalSymbolicValue.Kind kind);
   
   Uma solução para esta replicação séria a criação de uma classe comum entre as dependência destas duas funções para que todas elas usem a mesma classe para estas operações.
 

@@ -26,7 +26,7 @@ Toda análise foi realizada no branch master do repositório.
 
 * Há muito código duplicado?
 
-  A ferramenta possui 61 blocos de código duplicados, totalizando 1.433 linhas de código duplicados.
+  A ferramenta possui 61 blocos de código duplicados, totalizando 1.433 linhas de código duplicados. Comparado a quantidade de linhas de código total que é de 65.729, a quantidade de código duplicado representa 2.18% do projeto sonarqube, portanto é um valor aceitável comparado ao montante mas que pode ser melhorado.
 
 * Localize alguma duplicidade e verifique o que poderia ser feito para eliminar essa duplicidade.
 

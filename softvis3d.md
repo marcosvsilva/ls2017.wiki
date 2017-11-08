@@ -41,3 +41,7 @@ A ferramenta traz informações do sonarqube de forma gráfica e interativa, que
 * Nome dos pacotes
 
 ### Por que utilizar a ferramenta?
+
+Projetos muito grande e complexos demandam uma auditoria constante a respeito de sua qualidade, para isso o sonarqube auxilia muito o projeto, e com a ferramenta softvis3d essa auditoria fica ainda mais rápida e precisa. A ferramenta automaticamente transforma bloco de códigos em um desenho explorável em 3d, o que facilita a explorar o código e sua arquitetura, facilitando a apresentação e a análise do projeto como um todo.
+
+A Ferramenta trata relatórios abstrato do sonarqube com uma estrutura mais visualizável, aumentando a produtividade de toda equipe envolta do projeto e também dos usuários do software que podem visualizar mais facilmente como está sendo tratado o projeto, a cobertura de testes, o código fonte, a arquitetura e o software como um todo de forma rápida e dinâmica.

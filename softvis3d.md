@@ -27,3 +27,17 @@ Este layout a estrutura do projeto é representada como ruas em vez de pacotes c
 
 **sonarqube**
 ![](https://s1.postimg.org/7974psqevj/sonar2.png)
+
+### Informações importantes que a ferramenta apresenta
+
+A ferramenta traz informações do sonarqube de forma gráfica e interativa, que com ela, é possível em um projeto grande, uma visualização mais rápida de problemas mais relevantes.
+É possível rapidamente observar:
+* Complexidade
+* Cobertura
+* Número de autores
+* Issues
+* Novas issues
+* Issues abertas
+* Nome dos pacotes
+
+### Por que utilizar a ferramenta?

@@ -50,3 +50,20 @@ A Ferramenta trata relatórios abstrato do sonarqube com uma estrutura mais visu
 
 A ferramenta foi utilizada para realizar a análise do projeto integrado a essa disciplina disponível [aqui](https://github.com/marcosvsilva/MultiplicacaoDeMatrizes)
 
+Segue imagens das projeções da ferramenta para com o projeto.
+
+![](https://s1.postimg.org/1fu1esxmin/image.png)
+
+![](https://s1.postimg.org/6usjx8d7bz/image.png)
+
+![](https://s1.postimg.org/5h60t71xlb/image.png)
+
+![](https://s1.postimg.org/6r8xzikcbz/image.png)
+
+![](https://s1.postimg.org/2tgkiu9r4f/image.png)
+
+![](https://s1.postimg.org/9ii07l6o3j/image.png)
+
+![](https://s1.postimg.org/88f319pbxr/image.png)
+
+![](https://s1.postimg.org/94bkgpysnz/image.png)
